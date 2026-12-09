@@ -21,3 +21,4 @@ coverage/
 *.png
 *.jpg
 *.svg
+src/components/
