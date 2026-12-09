@@ -1,0 +1,17 @@
+node_modules/
+vendor/
+dist/
+build/
+out/
+coverage/
+tests/
+test/
+e2e/
+docs/
+*.json
+*.sql
+*.min.js
+*.lock
+*.png
+*.jpg
+*.svg
